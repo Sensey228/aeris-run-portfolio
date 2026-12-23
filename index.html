@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AERIS — беговая коллекция</title>
+<meta name="description" content="Концепция сайта беговых кроссовок AERIS">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <a class="logo" href="#top">AERIS<span>®</span></a>
+  <nav aria-label="Навигация"><a href="#collection">Коллекция</a><a href="#technology">Технология</a><a href="case.html">Дизайн-кейс ↗</a></nav>
+  <button class="bag" id="bag-open" aria-label="Открыть корзину">Корзина <span id="count">0</span></button>
+</header>
+<main id="top">
+<section class="stage" aria-label="Коллекция AERIS Flux">
+  <div class="stage-grid" aria-hidden="true"></div>
+  <div class="stage-meta"><span>PERFORMANCE RUNNING</span><span>SS / 26</span></div>
+  <div class="type-back" aria-hidden="true"><span>RUN</span><span>BEYOND</span></div>
+  <div class="shoe-layer"><img class="shoe" src="assets/shoe.png" alt="Беговой кроссовок AERIS Flux в бело-лаймовой расцветке"></div>
+  <div class="type-front" aria-hidden="true"><div class="type-back"><span>RUN</span><span>BEYOND</span></div></div>
+  <div class="stage-bottom">
+    <div><span class="tiny">01 / 01 &nbsp; PERFORMANCE</span><h1>AERIS FLUX</h1></div>
+    <a class="round" href="#collection" aria-label="Перейти к модели">↘</a>
+  </div>
+</section>
+<section class="product" id="collection">
+  <div class="product-art"><img class="shoe" src="assets/shoe.png" alt="Кроссовок AERIS Flux"></div>
+  <div class="product-info">
+    <div class="tiny">01 / КОЛЛЕКЦИЯ</div>
+    <h2>Flux Runner</h2>
+    <p>Лёгкий беговой кроссовок для городских тренировок. Сетчатый верх и объёмная подошва подчёркивают динамику модели.</p>
+    <fieldset><legend>Цвет <span id="color-name">Volt</span></legend>
+      <div class="colors">
+        <button class="color volt" data-color="volt" data-name="Volt" aria-label="Volt" aria-pressed="true"></button>
+        <button class="color graphite" data-color="graphite" data-name="Graphite" aria-label="Graphite" aria-pressed="false"></button>
+        <button class="color coral" data-color="coral" data-name="Coral" aria-label="Coral" aria-pressed="false"></button>
+      </div>
+    </fieldset>
+    <fieldset><legend>Размер EU</legend><div class="sizes">
+      <button data-size="39">39</button><button data-size="40">40</button><button data-size="41">41</button><button data-size="42">42</button><button data-size="43">43</button><button data-size="44">44</button>
+    </div></fieldset>
+    <button class="action" id="add">Добавить в корзину <span>↗</span></button>
+    <p class="notice" id="notice" role="status"></p>
+  </div>
+</section>
+<section class="technology" id="technology">
+  <div class="tiny">02 / КОНСТРУКЦИЯ</div><h2>Designed to move.</h2>
+  <div class="features">
+    <article><span>01</span><h3>Сетчатый верх</h3><p>Многослойная структура ткани для вентиляции.</p></article>
+    <article><span>02</span><h3>Мягкая подошва</h3><p>Объёмная форма межподошвы для плавного шага.</p></article>
+    <article><span>03</span><h3>Фиксация</h3><p>Шнуровка и усиленная зона пятки.</p></article>
+  </div>
+</section>
+</main>
+<footer><a class="logo" href="#top">AERIS<span>®</span></a><span>Учебная концепция · 2026</span><a href="case.html">О кейсе ↗</a></footer>
+<dialog id="bag-dialog"><div class="dialog-body"><button class="close" aria-label="Закрыть корзину">×</button><div class="tiny">AERIS / ДЕМО</div><h2>Корзина</h2><div id="bag-items"></div><p>Это демонстрация. Оплата и доставка недоступны.</p></div></dialog>
+<script src="app.js"></script>
+</body>
+</html>
